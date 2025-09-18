@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>從被忽視到重新被看見 - 國寶的蛻變故事</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft JhengHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f8f9fa;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            margin-top: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #ff6b6b, #feca57);
+            padding: 3rem 2rem;
+            text-align: center;
+            color: white;
+        }
+
+        .main-title {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            line-height: 1.2;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+
+        .hero-image {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+            border-bottom: 4px solid #ff6b6b;
+        }
+
+        .content {
+            padding: 3rem 2rem;
+        }
+
+        .section {
+            margin-bottom: 3rem;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+            border-left: 5px solid #ff6b6b;
+            padding-left: 1rem;
+        }
+
+        .highlight-quote {
+            background: linear-gradient(135deg, #ff9a9e, #fecfef);
+            padding: 2rem;
+            border-radius: 15px;
+            margin: 2rem 0;
+            border-left: 5px solid #ff6b6b;
+            font-size: 1.1rem;
+            font-style: italic;
+            color: #2c3e50;
+            box-shadow: 0 5px 15px rgba(255, 107, 107, 0.2);
+        }
+
+        .story-text {
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+            text-align: justify;
+        }
+
+        .emphasized-text {
+            background: linear-gradient(120deg, #a8edea 0%, #fed6e3 100%);
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-weight: 500;
+            display: inline-block;
+            margin: 0.5rem 0;
+        }
+
+        .transformation-stats {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .stat-item {
+            display: inline-block;
+            margin: 1rem 2rem;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, #ffeaa7, #fab1a0);
+            padding: 3rem 2rem;
+            border-radius: 15px;
+            margin: 3rem 0 0 0;
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        .cta-title {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-top: 1.5rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.6);
+        }
+
+        .footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* 響應式設計 */
+        @media (max-width: 768px) {
+            .container {
+                margin: 1rem;
+                border-radius: 15px;
+            }
+
+            .header {
+                padding: 2rem 1.5rem;
+            }
+
+            .main-title {
+                font-size: 2rem;
+            }
+
+            .subtitle {
+                font-size: 1rem;
+            }
+
+            .hero-image {
+                height: 250px;
+            }
+
+            .content {
+                padding: 2rem 1.5rem;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+            }
+
+            .story-text {
+                font-size: 1rem;
+            }
+
+            .highlight-quote {
+                padding: 1.5rem;
+                font-size: 1rem;
+            }
+
+            .transformation-stats {
+                padding: 1.5rem;
+            }
+
+            .stat-item {
+                display: block;
+                margin: 1rem 0;
+            }
+
+            .stat-number {
+                font-size: 2rem;
+            }
+
+            .cta-section {
+                padding: 2rem 1.5rem;
+            }
+
+            .cta-title {
+                font-size: 1.5rem;
+            }
+
+            .cta-button {
+                padding: 0.8rem 1.5rem;
+                font-size: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-image {
+                height: 200px;
+            }
+
+            .main-title {
+                font-size: 1.8rem;
+            }
+
+            .section-title {
+                font-size: 1.3rem;
+            }
+
+            .content {
+                padding: 1.5rem 1rem;
+            }
+
+            .highlight-quote {
+                padding: 1rem;
+            }
+        }
+
+        /* 動畫效果 */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .section {
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        /* 圖片響應式設計 */
+        .hero-image {
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            min-height: 200px;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        @media (min-width: 1200px) {
+            .hero-image {
+                height: 400px;
+            }
+        }
+
+        @media (min-width: 769px) and (max-width: 1199px) {
+            .hero-image {
+                height: 300px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-image {
+                height: 250px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-image {
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="main-title">從被忽視到重新被看見</h1>
+            <p class="subtitle">國寶的蛻變故事</p>
+        </header>
+
+        <!-- 主圖片位置，請將圖片命名為 hero-image.jpg 並放在同一資料夾 -->
+        <img src="hero-image.jpg" alt="國寶的蛻變故事主圖" class="hero-image">
+
+        <main class="content">
+            <div class="highlight-quote">
+                「同事拿了一支螺絲起子給她，說：你自己修」
+                <br><br>
+                有些時刻，會讓你突然明白自己在別人眼中是什麼樣子
+            </div>
+
+            <section class="section">
+                <div class="story-text">
+                    那天，國寶和另一個長髮飄逸的漂亮女同事，電腦同時壞了。一群男同事圍著漂亮女同事的電腦，七手八腳地幫忙修理。
+                </div>
+
+                <div class="story-text">
+                    而國寶向一位男同事求助時，他拿了一支螺絲起子給她，說：「你自己修理」。那一刻，她頓時覺得心理受創。
+                </div>
+
+                <div class="story-text">
+                    同樣是女同事，同樣是電腦壞了，為什麼待遇差這麼多？答案很殘酷，也很明顯——因為她胖。
+                </div>
+
+                <div class="emphasized-text">
+                    「當時正值年輕，別的女同事都身材標準、長髮飄逸，看起來漂漂亮亮的，但我看起來就是笨重笨重的，對自己完全沒自信」
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">胖是什麼罪嗎？</h2>
+                <div class="story-text">
+                    我們也不想胖，為什麼要被歧視？只有胖子懂，臉上勉強撐笑，其實心裡已被割了無數刀。但國寶並不是天生就胖的。
+                </div>
+
+                <div class="story-text">
+                    高職的時候，她一直維持在標準體重56-58公斤，那時候她常常跟同學一起運動，根本不知道什麼是節食。那是她人生中最輕鬆、最自在的時光。
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">重考那一年，我胖了30公斤</h2>
+                <div class="story-text">
+                    為了考上自己想要的「公立」學校，國寶決定重考一年。就在那一年，每天的補習班、K書中心、在家熬夜讀書⋯⋯她一路胖到85公斤，自此之後，就再也沒瘦過了。
+                </div>
+
+                <div class="transformation-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">56kg</span>
+                        <span class="stat-label">高職時期</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">→</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">85kg</span>
+                        <span class="stat-label">重考一年後</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">→</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">92kg</span>
+                        <span class="stat-label">最重時期</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">生活被體重綁架的日子</h2>
+                <div class="story-text">
+                    隨著年紀增長，國寶慢慢「好像」不再在意別人的眼光，但這是真的嗎？她覺得只是把這種在意的感覺藏起來不被發現。
+                </div>
+
+                <div class="story-text">
+                    因為她還是必須「假裝」自信、有光芒的站在陽光下，可是當太陽下山後的自己，是灰暗的。她一直覺得自己是在過雙重人格的生活。
+                </div>
+
+                <div class="story-text">
+                    生活上，很多事都因為「胖」而受限：連坐下彎腰穿襪子、綁鞋帶，都會因為胖，擠壓到胃、甚至向上擠壓到肺，連呼吸、喘氣都很困難。
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">「不要跳起來像大象跌倒一樣」</h2>
+                <div class="story-text">
+                    更讓國寶受傷的，是她的太極拳老師說的那句話。拳架裡常會有「跳」的動作，她的老師說：「可以不要跳起來像大象跌倒一樣嗎？」
+                </div>
+
+                <div class="story-text">
+                    她覺得自己像一坨肉拋向空中掉地上的感覺。老師教的學生全是賽場上的佼佼者、冠軍選手，而她怎麼都做不好、學不會，上場比賽也沒好成績。
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">無數次的減肥失敗</h2>
+                <div class="story-text">
+                    為了瘦下來，國寶試過了所有能想到的方法：
+                </div>
+
+                <div class="story-text">
+                    減肥藥導致沒辦法睡覺、心悸、滿臉痘痘～無效！台北有名的減肥診所，細針埋線，一直想吐、沒食慾、全身無力～無效！媚登峰減重花了她1桶金，最瘦到78公斤，很快復胖！
+                </div>
+
+                <div class="story-text">
+                    她曾經想過、也做過，只要可以瘦，即便吃藥會有副作用、會傷害身體也沒關係，等瘦下來之後再來調理！
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">死馬當活馬醫的最後一搏</h2>
+                <div class="story-text">
+                    一直到FB跳出一休減重班，她心想「又是騙人的廣告」。第一次官方發給她說明會通知，她沒參加。隔了半年，FB又跳出來一次。
+                </div>
+
+                <div class="story-text">
+                    這次她下定決心參加一休減重班。她覺得這是老天給她再一次改變的機會。反正都失敗那麼多次，那就死馬當活馬醫，再試最後一次。
+                </div>
+
+                <div class="emphasized-text">
+                    才2週，她心服口服，她完全被營養師馴服了
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">從被忽視到重新被看見</h2>
+                <div class="story-text">
+                    現在瘦下來了，國寶的世界完全不一樣了。有一天，她的太極拳老師跟她說：「你進步很多」。那個曾經說她「跳起來像大象跌倒」的老師，現在對她刮目相看。
+                </div>
+
+                <div class="story-text">
+                    但最讓她感動的，不是這些讚美，而是她終於不需要別人的肯定了。她現在可以靠自己發光——「抬頭挺胸、走在陽光裡」。
+                </div>
+
+                <div class="story-text">
+                    回到職場，那些曾經忽視她的同事，現在會主動跟她聊天。她不再是那個被拿螺絲起子打發的胖女孩。她重新被看見了，被尊重了。
+                </div>
+            </section>
+
+            <div class="highlight-quote">
+                「人窮極一生要探討、追求的應該是健康，而不是體重數字，因為當身體健康了，瘦就只是順便的事」
+                <br><br>
+                — 國寶
+            </div>
+
+            <section class="section">
+                <div class="story-text">
+                    來到一休減重班，她得到的不只是「瘦」這件事，還有她在一群「善」的團體裡，所吸收到的正能量，讓她更有能力去面對任何挑戰，正向地迎向它。
+                </div>
+
+                <div class="story-text">
+                    現在的她完全是一個走在陽光裡的人。雖然偶爾會有烏雲飄過、甚至打雷閃電，但陽光很快會再灑落在她身上！
+                </div>
+            </section>
+
+            <div class="cta-section">
+                <h2 class="cta-title">你也想重新被看見嗎？</h2>
+                <div class="story-text">
+                    如果你也像國寶一樣，曾經在職場上因為外表被區別對待；如果你也厭倦了那種「臉上勉強撐笑，心裡已被割了無數刀」的日子；如果你也想要從被忽視，到重新被看見、被尊重。
+                </div>
+                
+                <div class="story-text">
+                    我想告訴你：這不是夢想，這是可以實現的。國寶從92公斤的「大象」，變成現在可以「靠自己發光」的女人。她做到了，你也可以。
+                </div>
+
+                <div class="story-text">
+                    不要再讓體重決定你在別人心中的價值，不要再讓外表限制你的人生可能性。開始追求健康吧，因為當你健康了，瘦真的只是順便的事。
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>© 2025 健康蛻變故事分享 | 每個人都值得被看見與尊重</p>
+        </footer>
+    </div>
+</body>
+</html>
